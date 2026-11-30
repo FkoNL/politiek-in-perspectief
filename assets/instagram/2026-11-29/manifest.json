@@ -1,0 +1,43 @@
+{
+  "edition": "2026-11-29",
+  "source_sha256": "4d9b4a5156279fef1a20f2e5f6101d6c93a066f3d85c8b706f62414d0225b999",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "caption": "Deze week liepen ramingen, voorstellen en besluiten naast elkaar. In Nederland werd het begrotingstekort voor 2026 geraamd op 2,3 procent, terwijl een voorstel over mensenrechten en milieu in handelsketens naar de Raad van State ging. In Europa is de begroting voor 2027 afgerond, maar bleef een akkoord over de meerjarenbegroting uit. Ook werden nieuwe geneesmiddelenregels aangenomen; de gevolgen voor beschikbaarheid en tekorten moeten nog blijken.\n\nVolledig overzicht en bronnen via de link in bio.",
+  "content": {
+    "intro": "Najaarsnota, handelsketens, EU-begroting en geneesmiddelenregels.",
+    "caption": "Deze week liepen ramingen, voorstellen en besluiten naast elkaar. In Nederland werd het begrotingstekort voor 2026 geraamd op 2,3 procent, terwijl een voorstel over mensenrechten en milieu in handelsketens naar de Raad van State ging. In Europa is de begroting voor 2027 afgerond, maar bleef een akkoord over de meerjarenbegroting uit. Ook werden nieuwe geneesmiddelenregels aangenomen; de gevolgen voor beschikbaarheid en tekorten moeten nog blijken.\n\nVolledig overzicht en bronnen via de link in bio.",
+    "cards": [
+      {
+        "headline": "Najaarsnota raamt tekort op 2,3 procent",
+        "body": "Het kabinet stelde de Najaarsnota vast. Ook raamt het de overheidsschuld op 45,4 procent van het bbp. Circa 1,3 miljard euro aan departementale begrotingen is niet uitgegeven. De cijfers zijn ramingen; de nota laat nog niet zien waar de onderuitputting zit of welke resultaten zijn behaald.",
+        "status": "Raming; jaarcijfers volgen",
+        "footer": "De definitieve cijfers volgen in mei 2027. Bij verdere verantwoording is relevant waar geld niet is uitgegeven en welke beleidsresultaten er"
+      },
+      {
+        "headline": "Voorstel over verantwoordelijkheid in handelsketens naar Raad van State",
+        "body": "Het kabinet stuurde de Wet internationaal verantwoord ondernemen voor advies naar de Raad van State. Het voorstel moet Europese afspraken over zorgvuldigheid rond mensenrechten en milieu omzetten in Nederlands recht. De adviesaanvraag is nog geen wet.",
+        "status": "Voorstel; geen geldende wet",
+        "footer": "Het kabinet verwacht het voorstel in 2027 bij de Tweede Kamer in te dienen. Alleen na instemming van beide Kamers zouden verplichtingen ing|"
+      },
+      {
+        "headline": "EU-begroting voor 2027 afgerond; meerjarenbegroting blijft open",
+        "body": "De EU-begroting voor 2027 is goedgekeurd en ondertekend. Over het meerjarig financieel kader voor 2028–2034 kwam geen akkoord. Nederland verlangt met zes andere landen onder meer een kleinere begroting en behoud van een afdrachtcorrectie.",
+        "status": "Jaarbegroting afgerond",
+        "footer": "De jaarbegroting treedt op 1 januari 2027 in werking. Verdere gesprekken over de meerjarenbegroting zijn voor december voorzien."
+      },
+      {
+        "headline": "Europees Parlement keurt nieuwe geneesmiddelenregels goed",
+        "body": "Het Parlement keurde de geneesmiddelenhervorming en het akkoord over kritieke geneesmiddelen goed. De regels combineren bescherming voor ontwikkelaars met maatregelen om tekorten tegen te gaan, zoals steun voor productie en gezamenlijke inkoop. Goedkeuring garandeert nog geen leveringen.",
+        "status": "Wetgevingshandeling aangenomen",
+        "footer": "Voor de verordening volgen ondertekening en publicatie. De gevolgen moeten blijken uit onder meer beschikbaarheid voor patiënten en de voork"
+      }
+    ]
+  }
+}
