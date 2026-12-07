@@ -1,0 +1,43 @@
+{
+  "edition": "2026-12-06",
+  "source_sha256": "b6d2a7c0dac3b8d5c8c6da01e1e80f2d37ff678d4d6c99d6391b4420ef957e2c",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "caption": "Deze week werden afspraken over watervergunningen concreter en verscheen een eerste voortgangsrapportage over de uitvoering van het VN-verdrag Handicap. In Europa bereikten Parlement en Raad een voorlopig akkoord over energienetten. De omzettingstermijn voor de platformwerkrichtlijn verstreek; nationale uitvoering en handhaving zijn nu de toets. Afspraken en voorstellen zijn nog niet hetzelfde als aantoonbare resultaten of geldende nieuwe regels.\n\nVolledig overzicht en bronnen via de link in bio.",
+  "content": {
+    "intro": "Waterkwaliteit, toegankelijkheid, energienetten en platformwerk.",
+    "caption": "Deze week werden afspraken over watervergunningen concreter en verscheen een eerste voortgangsrapportage over de uitvoering van het VN-verdrag Handicap. In Europa bereikten Parlement en Raad een voorlopig akkoord over energienetten. De omzettingstermijn voor de platformwerkrichtlijn verstreek; nationale uitvoering en handhaving zijn nu de toets. Afspraken en voorstellen zijn nog niet hetzelfde als aantoonbare resultaten of geldende nieuwe regels.\n\nVolledig overzicht en bronnen via de link in bio.",
+    "cards": [
+      {
+        "headline": "Waterafspraken koppelen doelen aan vergunningen en termijnen",
+        "body": "Nederland en de Europese Commissie spraken af dat vergunningen voor relevante lozingen op rijkswateren in 2027 worden geactualiseerd. Voor alle betreffende vergunningen geldt 2033 als afgesproken eindpunt. De afspraken betekenen niet dat de waterdoelen al zijn gehaald.",
+        "status": "Afspraken, uitvoering loopt",
+        "footer": "Volgende toets: tijdig bijgewerkte vergunningen én meetbare verbetering van de waterkwaliteit."
+      },
+      {
+        "headline": "Handicapverdrag: maatregelen lopen, uitkomsten zijn niet overal zichtbaar",
+        "body": "Volgens de eerste voortgangsrapportage ligt het grootste deel van de maatregelen op schema. Tegelijk zijn er achterstanden, onder meer bij werk, onderwijs en veiligheid, en ontbreken gegevens om de feitelijke toegankelijkheid goed vast te stellen.",
+        "status": "Voortgangsrapportage",
+        "footer": "Een kwalitatieve monitor met ervaringen van mensen met een beperking wordt eind 2027 aan de Kamer verwacht."
+      },
+      {
+        "headline": "Voorlopig Europees akkoord over grensoverschrijdende energienetten",
+        "body": "Parlement en Raad bereikten een voorlopig akkoord over gezamenlijke planning voor elektriciteit, waterstof en gas tot 2050. Het akkoord voorziet ook in een geleidelijke bestemming van 30 procent van congestie-inkomsten voor grensoverschrijdende projecten, uiterlijk in 2032.",
+        "status": "Voorlopig akkoord",
+        "footer": "Het akkoord moet nog worden bekrachtigd en formeel vastgesteld. Aanleg van verbindingen blijft een volgende uitvoeringsstap."
+      },
+      {
+        "headline": "Platformwerkregels: omzettingstermijn verstreken",
+        "body": "Lidstaten moesten de Europese richtlijn uiterlijk 2 december omzetten in nationale wetgeving. De regels omvatten procedures rond arbeidsstatus en rechten op informatie over geautomatiseerde systemen. Het rechtsvermoeden maakt niet automatisch iedere platformwerker werknemer.",
+        "status": "Omzettingstermijn verstreken",
+        "footer": "De toets wordt of nationale procedures, informatie en menselijke herbeoordeling daadwerkelijk beschikbaar zijn."
+      }
+    ]
+  }
+}
