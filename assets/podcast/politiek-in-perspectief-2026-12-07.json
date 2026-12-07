@@ -1,0 +1,135 @@
+{
+  "title": "Politiek in Perspectief — 7 december 2026",
+  "status": "klaar",
+  "publication_date": "2026-12-07",
+  "period": "30 november 2026–6 december 2026",
+  "ai_voice": true,
+  "disclosure": "Deze aflevering is ingesproken met een AI-stem, op basis van menselijke instructies.",
+  "voice": "marin",
+  "model": "gpt-4o-mini-tts",
+  "duration_seconds": 571.1,
+  "raw_duration_seconds": 571.1,
+  "tempo_adjustment": 1,
+  "narration_speed": 1,
+  "narration_instructions": "Spreek rustig, helder en warm Nederlands. Houd het tempo bedachtzaam en journalistiek, zonder opgewekte reclamesfeer.",
+  "word_count": 1144,
+  "source_edition": "edities/2026-12-06.html",
+  "source_blob_sha": "457fcf85601587a3ee4b1a55630e06f6ec89e7fe",
+  "generated_at": "2026-12-07T04:22:14.129Z",
+  "chapters": [
+    {
+      "title": "Opening",
+      "start_seconds": 0
+    },
+    {
+      "title": "Waterkwaliteit en vergunningen",
+      "start_seconds": 33.9
+    },
+    {
+      "title": "Toegankelijkheid in de praktijk",
+      "start_seconds": 97.85
+    },
+    {
+      "title": "Onderzoek naar pensioencompensatie",
+      "start_seconds": 156.7
+    },
+    {
+      "title": "Veiligere wegen en fatbikes",
+      "start_seconds": 215.1
+    },
+    {
+      "title": "Online informatie en privacy",
+      "start_seconds": 272.5
+    },
+    {
+      "title": "Europese energienetten",
+      "start_seconds": 335.8
+    },
+    {
+      "title": "Rechten bij platformwerk",
+      "start_seconds": 405.1
+    },
+    {
+      "title": "Asielsolidariteit voor 2027",
+      "start_seconds": 463.15
+    },
+    {
+      "title": "Vooruitblik en afsluiting",
+      "start_seconds": 524.95
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/sociale-partners-pensioenuitvoerders-en-minister-mogelijke-oplossing-pensioencompensatie",
+      "title": "Rijksoverheid — mogelijke oplossing pensioencompensatie, 30 november"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
+      "title": "Rijksoverheid — uitvoering Werkagenda VN-verdrag Handicap"
+    },
+    {
+      "url": "https://berthub.eu/tkconv/document.html?nummer=2026D63592",
+      "title": "Tweede Kamer — voortgangsbrief van 4 december, tekst via OpenTK"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/nederland-en-europa-zetten-schouders-onder-verbetering-van-waterkwaliteit",
+      "title": "Rijksoverheid — afspraken Nederland en Europese Commissie over waterkwaliteit"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-stuurt-wet-voor-online-informatievergaring-bij-ernstige-ordeverstoringen-naar-tweede-kamer",
+      "title": "Rijksoverheid — wetsvoorstel online informatievergaring, 4 december"
+    },
+    {
+      "url": "https://www.raadvanstate.nl/adviezen/@157464/w16-26-00085-ii/",
+      "title": "Raad van State — advies van 2 september 2026"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/03/kabinet-gaat-voor-trendbreuk-minder-doden-en-gewonden-in-verkeer",
+      "title": "Rijksoverheid — aangescherpte aanpak verkeersveiligheid, 3 december"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/aparte-categorie-voor-fatbikes-maakt-minimumleeftijd-en-fatbikevrije-zones-mogelijk",
+      "title": "Rijksoverheid — aparte categorie en minimumleeftijd fatbikes, 4 december"
+    },
+    {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/",
+      "title": "Raad van de EU — voorlopig akkoord TEN-E, 2 december"
+    },
+    {
+      "url": "https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en",
+      "title": "Europese Commissie — voorstellen energiezekerheid, 2 december"
+    },
+    {
+      "url": "https://www.entsoe.eu/news/2026/12/02/eu-grids-package-entso-e-statement-on-ten-e-provisional-agreement/",
+      "title": "ENTSO-E — reactie op het voorlopige nettenakkoord"
+    },
+    {
+      "url": "https://www.consilium.europa.eu/en/meetings/tte/2026/12/10/",
+      "title": "Raad van de EU — agenda Energieraad 10 december"
+    },
+    {
+      "url": "https://employment-social-affairs.ec.europa.eu/news/commission-calls-eu-platform-work-rules-become-reality-across-eu-countries-2026-12-02_en",
+      "title": "Europese Commissie — oproep tot uitvoering platformwerkregels, 2 december"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/2831/oj/eng",
+      "title": "EUR-Lex — platformwerkrichtlijn van 23 oktober 2024"
+    },
+    {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/pact-on-migration-and-asylum-council-agrees-on-solidarity-contributions-for-2027/",
+      "title": "Raad van de EU — politiek akkoord solidariteitspool 2027"
+    },
+    {
+      "url": "https://www.consilium.europa.eu/media/ioaisu2t/composition-of-the-solidarity-pool.pdf",
+      "title": "Raad van de EU — tabel nationale bijdragen, 3 december"
+    },
+    {
+      "url": "https://research.europarl.europa.eu/EPRS_BRI(2026)799336",
+      "title": "Europees Parlement/EPRS — begrotingsvergelijking, bijgewerkt 4 december"
+    },
+    {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+      "title": "Europese Raad — gezamenlijke verklaring EU, E5, NAVO en Oekraïne"
+    }
+  ]
+}
