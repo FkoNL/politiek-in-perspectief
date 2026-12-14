@@ -59,3 +59,6 @@ De wrappers starten rond 01:15 Nederlandse tijd met twee UTC-crons voor zomer- e
 De gezamenlijke redactionele uitgangspunten en de afzonderlijke regioprompts staan in `prompts/regions/`. De generator gebruikt de bestaande OpenAI-sleutel, verplicht webonderzoek en hergebruikt de artikelvormgeving. De nieuwe katernen starten zonder eigen illustratie of podcast/Instagram-publicatie.
 
 Voor een handmatige run selecteer je het gewenste katern onder Actions en kies je Run workflow op main. Een lege datum betekent vandaag in Europe/Amsterdam; een bestaande editie wordt alleen opnieuw gegenereerd als je de herzieningsoptie selecteert. Tests zonder API-aanroepen: `node --test tests/regions.test.mjs`.
+
+### Alle regionale katernen tegelijk inhalen
+Gebruik de workflow **Maak alle regionale katernen (inhaalrun)** om de drie regio’s voor dezelfde verslagweek te genereren. Bestaande edities worden niet opnieuw gemaakt. Deze workflow publiceert de complete site eenmaal nadat de generatiejobs zijn afgerond; de afzonderlijke weekworkflows houden hun normale eigen publicatie.
