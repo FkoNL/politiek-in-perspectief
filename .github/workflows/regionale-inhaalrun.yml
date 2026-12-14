@@ -1,0 +1,89 @@
+name: Maak alle regionale katernen (inhaalrun)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/regionale-inhaal-trigger.txt'
+  workflow_dispatch:
+    inputs:
+      edition_date:
+        description: "Publicatiedatum (YYYY-MM-DD); leeg betekent vandaag"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: regionale-inhaalrun
+  cancel-in-progress: false
+
+jobs:
+  datum:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      date: ${{ steps.datum.outputs.date }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Bepaal verslagperiode
+        id: datum
+        env:
+          REQUESTED_DATE: ${{ inputs.edition_date }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFile, appendFile } from 'node:fs/promises';
+          import { publicationDate } from './scripts/regions.mjs';
+          const requested = process.env.EVENT_NAME === 'push'
+            ? (await readFile('.github/regionale-inhaal-trigger.txt','utf8')).trim()
+            : process.env.REQUESTED_DATE || undefined;
+          const date = publicationDate(requested).date;
+          await appendFile(process.env.GITHUB_OUTPUT, 'date=' + date + '\n');
+          NODE
+  verenigde-staten:
+    needs: datum
+    concurrency:
+      group: katern-verenigde-staten
+      cancel-in-progress: false
+    uses: ./.github/workflows/publiceer-regionaal-katern.yml
+    with:
+      region: verenigde-staten
+      edition_date: ${{ needs.datum.outputs.date }}
+      regenerate: false
+    secrets:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+  azie-india:
+    needs: [datum, verenigde-staten]
+    if: ${{ !cancelled() && needs.datum.result == 'success' }}
+    concurrency:
+      group: katern-azie-india
+      cancel-in-progress: false
+    uses: ./.github/workflows/publiceer-regionaal-katern.yml
+    with:
+      region: azie-india
+      edition_date: ${{ needs.datum.outputs.date }}
+      regenerate: false
+    secrets:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+  zuid-amerika:
+    needs: [datum, azie-india]
+    if: ${{ !cancelled() && needs.datum.result == 'success' }}
+    concurrency:
+      group: katern-zuid-amerika
+      cancel-in-progress: false
+    uses: ./.github/workflows/publiceer-regionaal-katern.yml
+    with:
+      region: zuid-amerika
+      edition_date: ${{ needs.datum.outputs.date }}
+      regenerate: false
+    secrets:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
