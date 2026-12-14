@@ -20,7 +20,7 @@ export function archiveTabs(id='nederland-europa',prefix='') {
   return '<nav class="archive-tabs" aria-label="Kies katern">'+allIds.map(x=>'<a '+(x===id?'aria-current="page" ':'')+'href="'+archiveLink(x,prefix)+'">'+esc(name(x))+'</a>').join('')+'</nav>';
 }
 export function internationalCards(prefix='') {
-  return '<section class="world shell" aria-labelledby="world-heading"><div class="world-heading"><h2 id="world-heading">Ook in perspectief</h2><p>Drie internationale katernen, één rustige blik op de wereld.</p></div><div class="world-grid">'+regionIds.map(id=>{const r=regions[id];return '<article class="world-card '+id+'"><div class="card-accent"></div><h3>'+esc(r.title)+'</h3><p>'+esc(r.description)+'</p><a class="region-link" href="'+rootLink(id,prefix)+'">Naar het katern <span aria-hidden="true">→</span></a></article>'}).join('')+'</div></section>';
+  return '<section class="world shell" aria-labelledby="world-heading"><div class="world-heading"><h2 id="world-heading">Ook in perspectief</h2><p>Vier internationale katernen, één rustige blik op de wereld.</p></div><div class="world-grid">'+regionIds.map(id=>{const r=regions[id];return '<article class="world-card '+id+'"><div class="card-accent"></div><h3>'+esc(r.title)+'</h3><p>'+esc(r.description)+'</p><a class="region-link" href="'+rootLink(id,prefix)+'">Naar het katern <span aria-hidden="true">→</span></a></article>'}).join('')+'</div></section>';
 }
 export function decorateNlEdition(html,{home=false,prefix=''}={}) {
   html = html.replace(/<header class="site-header">[\s\S]*?<\/header>/,siteHeader({prefix}));
@@ -60,3 +60,4 @@ export function renderRegionArchive(id,entries=[]) {
   const items=entries.length?entries.map(e=>'<article class="archive-item"><div><p class="eyebrow">'+esc(e.range)+'</p><h2>'+esc(r.title)+', in perspectief</h2><p>Een wekelijkse editie met politieke context, open vragen en bronnen.</p></div><a class="text-link" href="edities/'+esc(e.id)+'.html">Lees editie <span aria-hidden="true">→</span></a></article>').join(''):'<article class="empty-archive"><h2>De eerste editie volgt.</h2><p>Nieuwe weekedities verschijnen hier zodra het katern van start gaat.</p></article>';
   return doc({title:'Archief · '+r.title,description:'Het archief van '+r.title+'.',prefix,id,archive:true,content:'<div class="shell archive"><div class="archive-intro"><p class="eyebrow">ALLE EDITIES</p><h1>Archief</h1><p class="intro">Een groeiende verzameling van rustige, wekelijkse politieke context.</p></div>'+archiveTabs(id,prefix)+'<section class="archive-list" aria-label="Edities">'+items+'</section><p class="archive-note">Nieuwe edities verschijnen op '+r.day+'.</p></div>'});
 }
+

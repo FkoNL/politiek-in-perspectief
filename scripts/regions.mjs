@@ -19,6 +19,13 @@ export const regions = Object.freeze({
     intro: 'De politieke week in Zuid-Amerika, vanuit de landen zelf. Van bestuur en economie tot de rechtsstaat en regionale samenwerking.',
     sections: ['Landen & bestuur', 'Economie & samenleving', 'Regionale samenwerking'],
     prompt: 'south-america.md'
+  },
+  'afrika': {
+    title: 'Afrika', day: 'vrijdag', accent: 'afrika',
+    description: 'Politiek, democratie, economie en regionale samenwerking op het Afrikaanse continent.',
+    intro: 'De politieke week in Afrika, vanuit de landen zelf. Van bestuur en maatschappelijke ontwikkelingen tot economie en regionale samenwerking.',
+    sections: ['Noord-Afrika', 'West-Afrika', 'Centraal-Afrika', 'Oost-Afrika', 'Zuidelijk Afrika', 'Continentale & regionale samenwerking'],
+    prompt: 'africa.md'
   }
 });
 export const regionIds = Object.keys(regions);
@@ -43,3 +50,4 @@ export function publicationDate(value = new Intl.DateTimeFormat('sv-SE', {timeZo
   const format = d => new Intl.DateTimeFormat('nl-NL',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(d);
   return {date:value, formatted:format(today), id:end.toISOString().slice(0,10), range:format(start)+'–'+format(end)};
 }
+

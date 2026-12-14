@@ -17,7 +17,7 @@ const mock=id=>async(_url,request)=>{
 };
 
 test('Alle weekdagen gebruiken de laatst voltooide maandag-zondagweek',()=>{
- for(const d of ['2026-12-14','2026-12-15','2026-12-16','2026-12-17','2026-12-20'])assert.equal(publicationDate(d).id,'2026-12-13');
+ for(const d of ['2026-12-14','2026-12-15','2026-12-16','2026-12-17','2026-12-18','2026-12-20'])assert.equal(publicationDate(d).id,'2026-12-13');
  assert.equal(publicationDate('2026-12-21').id,'2026-12-20');
  assert.throws(()=>publicationDate('2026-02-30'));
  assert.throws(()=>getRegion('__proto__'));
@@ -38,7 +38,7 @@ test('Nederlandse homepage en archief behouden inhoud en voegen regionale links 
  const home=decorateNlEdition(input,{home:true});assert.match(home,/Oorspronkelijk artikel/);assert.match(home,/Ook in perspectief/);
  const historic=decorateNlEdition(input,{prefix:'../'});assert.match(historic,/\.\.\/katernen\/azie-india\/index.html/);assert.doesNotMatch(historic,/Ook in perspectief/);
  const archive=decorateNlArchive('<header class="site-header"></header><section class="archive-list">Oud archief</section>');
- assert.match(archive,/Oud archief/);assert.match(archive,/katernen\/zuid-amerika\/archief.html/);
+ assert.match(archive,/Oud archief/);assert.match(archive,/katernen\/zuid-amerika\/archief.html/);assert.match(archive,/katernen\/afrika\/archief.html/);assert.match(home,/katernen\/afrika\/index.html/);assert.equal(getRegion('afrika').day,'vrijdag');
 });
 test('Generatie schrijft alleen regionale bestanden; herhaling bespaart API; achteraf inhalen vervangt nieuwste editie niet',async t=>{
  const root=await mkdtemp(path.join(os.tmpdir(),'pip-region-'));t.after(()=>rm(root,{recursive:true,force:true}));
@@ -70,3 +70,4 @@ test('Markdown-bronverwijzingen in samenvatting en vooruitblik worden veilige li
   assert.match(html,/href="https:\/\/example\.org\/agenda"/);
   assert.doesNotMatch(html,/\[bron\]\(/);
 });
+

@@ -48,11 +48,12 @@ De openbare feed staat op `https://politiekinperspectief.nl/podcast.xml`. Elke g
 
 
 ## Internationale katernen
-De hoofdeditie Nederland & Europa behoudt de bestaande maandagworkflow, podcast en Instagram. De drie internationale katernen worden alleen op de website gepubliceerd:
+De hoofdeditie Nederland & Europa behoudt de bestaande maandagworkflow, podcast en Instagram. De vier internationale katernen worden alleen op de website gepubliceerd:
 
 - Dinsdag: Verenigde Staten (`katernen/verenigde-staten/`)
 - Woensdag: Azië & India (`katernen/azie-india/`)
 - Donderdag: Zuid-Amerika (`katernen/zuid-amerika/`)
+- Vrijdag: Afrika (`katernen/afrika/`)
 
 De wrappers starten rond 01:15 Nederlandse tijd met twee UTC-crons voor zomer- en wintertijd; GitHub Actions kan vertraagd starten. Een bestaande editie wordt vóór een nieuwe API-aanroep herkend. Alle katernen behandelen dezelfde laatst voltooide maandag-zondagweek. Elke regio heeft een eigen index, archief en gedateerde editie. Achteraf inhalen wijzigt de nieuwste editie niet wanneer er al een recentere editie is.
 
@@ -61,4 +62,5 @@ De gezamenlijke redactionele uitgangspunten en de afzonderlijke regioprompts sta
 Voor een handmatige run selecteer je het gewenste katern onder Actions en kies je Run workflow op main. Een lege datum betekent vandaag in Europe/Amsterdam; een bestaande editie wordt alleen opnieuw gegenereerd als je de herzieningsoptie selecteert. Tests zonder API-aanroepen: `node --test tests/regions.test.mjs`.
 
 ### Alle regionale katernen tegelijk inhalen
-Gebruik de workflow **Maak alle regionale katernen (inhaalrun)** om de drie regio’s voor dezelfde verslagweek te genereren. Bestaande edities worden niet opnieuw gemaakt. Deze workflow publiceert de complete site eenmaal nadat de generatiejobs zijn afgerond; de afzonderlijke weekworkflows houden hun normale eigen publicatie.
+Gebruik de workflow **Maak alle regionale katernen (inhaalrun)** om de vier regio’s voor dezelfde verslagweek te genereren. Bestaande edities worden niet opnieuw gemaakt. Deze workflow publiceert de complete site eenmaal nadat de generatiejobs zijn afgerond; de afzonderlijke weekworkflows houden hun normale eigen publicatie.
+

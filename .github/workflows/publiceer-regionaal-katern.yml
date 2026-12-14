@@ -57,7 +57,7 @@ jobs:
         env:
           REGION: ${{ inputs.region }}
         run: |
-          case "$REGION" in azie-india|verenigde-staten|zuid-amerika) ;; *) exit 1 ;; esac
+          case "$REGION" in azie-india|verenigde-staten|zuid-amerika|afrika) ;; *) exit 1 ;; esac
           git config user.name "politiek-in-perspectief[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- "katernen/$REGION"
@@ -82,3 +82,4 @@ jobs:
     with:
       # Gebruik de actuele main zodat een andere recentere editie niet wordt teruggedraaid.
       ref: main
+
