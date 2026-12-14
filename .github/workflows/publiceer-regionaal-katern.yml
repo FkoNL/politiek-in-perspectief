@@ -14,6 +14,11 @@ on:
         required: false
         type: boolean
         default: false
+      deploy:
+        description: "Publiceer de site na generatie (uit bij een gezamenlijke inhaalrun)"
+        required: false
+        type: boolean
+        default: true
     secrets:
       OPENAI_API_KEY:
         required: true
@@ -68,6 +73,7 @@ jobs:
           echo "Geen wijzigingen; bestaande editie kan opnieuw worden gedeployed."
   publiceer:
     needs: maak-katern
+    if: ${{ inputs.deploy }}
     permissions:
       contents: read
       pages: write

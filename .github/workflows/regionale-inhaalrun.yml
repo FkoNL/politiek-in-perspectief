@@ -59,6 +59,7 @@ jobs:
       region: verenigde-staten
       edition_date: ${{ needs.datum.outputs.date }}
       regenerate: false
+      deploy: false
     secrets:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
   azie-india:
@@ -72,6 +73,7 @@ jobs:
       region: azie-india
       edition_date: ${{ needs.datum.outputs.date }}
       regenerate: false
+      deploy: false
     secrets:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
   zuid-amerika:
@@ -85,5 +87,12 @@ jobs:
       region: zuid-amerika
       edition_date: ${{ needs.datum.outputs.date }}
       regenerate: false
+      deploy: false
     secrets:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+  publiceer-alle-katernen:
+    needs: [datum, verenigde-staten, azie-india, zuid-amerika]
+    if: ${{ !cancelled() && needs.datum.result == 'success' && (needs.verenigde-staten.result == 'success' || needs.azie-india.result == 'success' || needs.zuid-amerika.result == 'success') }}
+    uses: ./.github/workflows/deploy-pages.yml
+    with:
+      ref: main
