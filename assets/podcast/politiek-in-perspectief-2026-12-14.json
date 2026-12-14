@@ -1,0 +1,123 @@
+{
+  "title": "Politiek in Perspectief — 14 december 2026",
+  "status": "klaar",
+  "publication_date": "2026-12-14",
+  "period": "7 december 2026–13 december 2026",
+  "ai_voice": true,
+  "disclosure": "Deze aflevering is ingesproken met een AI-stem, op basis van menselijke instructies.",
+  "voice": "marin",
+  "model": "gpt-4o-mini-tts",
+  "duration_seconds": 571.4,
+  "raw_duration_seconds": 571.4,
+  "tempo_adjustment": 1,
+  "narration_speed": 1,
+  "narration_instructions": "Spreek rustig, helder en warm Nederlands. Houd het tempo bedachtzaam en journalistiek, zonder opgewekte reclamesfeer.",
+  "word_count": 1161,
+  "source_edition": "edities/2026-12-13.html",
+  "source_blob_sha": "52e6cefbeda3cd6cb529ffe96ade193e07c456d3",
+  "generated_at": "2026-12-14T10:50:29.717Z",
+  "chapters": [
+    {
+      "title": "Opening",
+      "start_seconds": 0
+    },
+    {
+      "title": "Begrotingssteun en parlementaire afronding",
+      "start_seconds": 37.75
+    },
+    {
+      "title": "Woningbouw en bescherming van huurders",
+      "start_seconds": 97.3
+    },
+    {
+      "title": "Snellere uitbreiding van het stroomnet",
+      "start_seconds": 163.3
+    },
+    {
+      "title": "Terneuzen verder onderzocht voor kerncentrales",
+      "start_seconds": 217.5
+    },
+    {
+      "title": "Voorstel voor suikerbelasting",
+      "start_seconds": 272.95
+    },
+    {
+      "title": "Geneesmiddelen en medische hulpmiddelen",
+      "start_seconds": 326.4
+    },
+    {
+      "title": "Grondstoffen en handelsafhankelijkheid",
+      "start_seconds": 389.95
+    },
+    {
+      "title": "Steun aan Oekraïne",
+      "start_seconds": 442.4
+    },
+    {
+      "title": "Digitale bedrijfsportemonnees",
+      "start_seconds": 487
+    },
+    {
+      "title": "Vooruitblik en afsluiting",
+      "start_seconds": 525.25
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.tweedekamer.nl/nieuws/kamernieuws/stemmingen-over-de-begrotingen-2027",
+      "title": "Tweede Kamer — Stemmingen over de begrotingen"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/documenten/2026/12/11/letterlijke-tekst-persconferentie-na-ministerraad-11-december-2026",
+      "title": "Rijksoverheid — Toelichting tijdens persconferentie"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/euro480-miljoen-voor-55.000-nieuwe-woningen-in-heel-nederland",
+      "title": "Rijksoverheid — €480 miljoen voor woningbouw"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/wet-goed-verhuurderschap-werkt-maar-aandacht-voor-uitvoering-blijft-nodig",
+      "title": "Rijksoverheid — Uitvoering Wet goed verhuurderschap"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/kabinet-wil-stroomnet-sneller-uitbreiden-met-stikstofvrijstelling",
+      "title": "Rijksoverheid — Stikstofvrijstelling voor stroomnet"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrales",
+      "title": "Rijksoverheid — Locatiekeuze kerncentrales"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/per-2030-suikerbelasting-op-eten-en-drinken",
+      "title": "Rijksoverheid — Voorstel suikerbelasting"
+    },
+    {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
+      "title": "Raad van de EU — Critical Medicines Act aangenomen"
+    },
+    {
+      "url": "https://www.consilium.europa.eu/nl/press/press-releases/2026/12/08/council-backs-simpler-eu-rules-for-medical-devices-while-safeguarding-patient-safety/",
+      "title": "Raad van de EU — Onderhandelingspositie medische hulpmiddelen"
+    },
+    {
+      "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)799337",
+      "title": "EPRS — Vereenvoudiging regels medische hulpmiddelen"
+    },
+    {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2712/IP_26_2712_EN.pdf",
+      "title": "Europese Commissie — Negentien strategische grondstoffenprojecten"
+    },
+    {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/qanda_26_2721/QANDA_26_2721_EN.pdf",
+      "title": "Europese Commissie — Uitleg DiversifyEU-pakket"
+    },
+    {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
+      "title": "Raad van de EU — Tiende betaling Ukraine Facility"
+    },
+    {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+      "title": "Raad van de EU — Voorlopig akkoord European Business Wallets"
+    }
+  ]
+}
