@@ -45,3 +45,17 @@ Een speler op de website, een podcastfeed en distributie naar Apple Podcasts zij
 ## Podcastfeed en Apple Podcasts
 
 De openbare feed staat op `https://politiekinperspectief.nl/podcast.xml`. Elke gepubliceerde aflevering wordt daarin met een vaste MP3-link, speelduur en cover opgenomen. Voeg deze URL eenmalig toe in Apple Podcasts Connect om de show bij Apple Podcasts in te dienen. Apple kan daarbij om een publieke contact-e-mail voor de podcast vragen; die wordt niet in deze repository opgeslagen.
+
+
+## Internationale katernen
+De hoofdeditie Nederland & Europa behoudt de bestaande maandagworkflow, podcast en Instagram. De drie internationale katernen worden alleen op de website gepubliceerd:
+
+- Dinsdag: Verenigde Staten (`katernen/verenigde-staten/`)
+- Woensdag: Azië & India (`katernen/azie-india/`)
+- Donderdag: Zuid-Amerika (`katernen/zuid-amerika/`)
+
+De wrappers starten rond 01:15 Nederlandse tijd met twee UTC-crons voor zomer- en wintertijd; GitHub Actions kan vertraagd starten. Een bestaande editie wordt vóór een nieuwe API-aanroep herkend. Alle katernen behandelen dezelfde laatst voltooide maandag-zondagweek. Elke regio heeft een eigen index, archief en gedateerde editie. Achteraf inhalen wijzigt de nieuwste editie niet wanneer er al een recentere editie is.
+
+De gezamenlijke redactionele uitgangspunten en de afzonderlijke regioprompts staan in `prompts/regions/`. De generator gebruikt de bestaande OpenAI-sleutel, verplicht webonderzoek en hergebruikt de artikelvormgeving. De nieuwe katernen starten zonder eigen illustratie of podcast/Instagram-publicatie.
+
+Voor een handmatige run selecteer je het gewenste katern onder Actions en kies je Run workflow op main. Een lege datum betekent vandaag in Europe/Amsterdam; een bestaande editie wordt alleen opnieuw gegenereerd als je de herzieningsoptie selecteert. Tests zonder API-aanroepen: `node --test tests/regions.test.mjs`.

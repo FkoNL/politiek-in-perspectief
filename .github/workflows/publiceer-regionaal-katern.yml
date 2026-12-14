@@ -1,0 +1,78 @@
+name: Regionaal katern genereren en publiceren
+
+on:
+  workflow_call:
+    inputs:
+      region:
+        required: true
+        type: string
+      edition_date:
+        required: false
+        type: string
+        default: ""
+      regenerate:
+        required: false
+        type: boolean
+        default: false
+    secrets:
+      OPENAI_API_KEY:
+        required: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  maak-katern:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - name: Haal de nieuwste site op
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Controleer het publicatiesysteem
+        run: node --test tests/regions.test.mjs
+      - name: Genereer de regionale editie
+        env:
+          REGION: ${{ inputs.region }}
+          EDITION_DATE: ${{ inputs.edition_date }}
+          REGENERATE: ${{ inputs.regenerate }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node scripts/generate-regional-edition.mjs
+      - name: Bewaar alleen de bestanden van dit katern
+        env:
+          REGION: ${{ inputs.region }}
+        run: |
+          case "$REGION" in azie-india|verenigde-staten|zuid-amerika) ;; *) exit 1 ;; esac
+          git config user.name "politiek-in-perspectief[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "katernen/$REGION"
+          if ! git diff --cached --quiet; then
+            git commit -m "Publiceer regionaal katern $REGION"
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then exit 0; fi
+              sleep "$((attempt * 3))"
+            done
+            exit 1
+          fi
+          echo "Geen wijzigingen; bestaande editie kan opnieuw worden gedeployed."
+  publiceer:
+    needs: maak-katern
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy-pages.yml
+    with:
+      # Gebruik de actuele main zodat een andere recentere editie niet wordt teruggedraaid.
+      ref: main
