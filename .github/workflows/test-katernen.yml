@@ -6,7 +6,10 @@ on:
       - 'scripts/generate-regional-edition.mjs'
       - 'scripts/generate-weekly-edition.mjs'
       - 'scripts/render-story.mjs'
+      - 'scripts/build-homepage.mjs'
       - 'tests/regions.test.mjs'
+      - 'tests/homepage.test.mjs'
+      - '.github/workflows/deploy-pages.yml'
       - 'prompts/regions/**'
       - 'katernen/**'
       - 'assets/styles.css'
@@ -22,5 +25,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --test tests/regions.test.mjs
+      - run: node --test tests/regions.test.mjs tests/homepage.test.mjs
       - run: node --check scripts/generate-weekly-edition.mjs
+

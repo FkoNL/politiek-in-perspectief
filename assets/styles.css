@@ -34,3 +34,47 @@
 .region-hero.azie-india{background:#f0e6d5}.region-hero.verenigde-staten{background:#e1e8ec}.region-hero.zuid-amerika{background:#e9e3d9}.region-hero.afrika{background:#e5ead8}.secondary{display:inline-block;font-size:.82rem;font-weight:700;margin-left:1.1rem;color:var(--moss);text-underline-offset:.25em}.region-hero .secondary:first-of-type{margin-left:0}.region-hero+.brief{padding-top:4rem}.region-empty{padding:4rem 0}.region-empty h2{font-size:3rem}.archive-tabs{display:flex;flex-wrap:wrap;gap:1.8rem;margin-bottom:1rem}.archive-tabs a{padding:.75rem 0;border-bottom:3px solid transparent;font-size:.85rem}.archive-tabs a[aria-current=page]{border-color:var(--moss);color:var(--ink)}.empty-archive{padding:2.5rem 0}.empty-archive h2{font-size:2.7rem}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.edition-nav{flex-wrap:wrap}
 @media(max-width:720px){.masthead-nav{gap:.9rem}.site-header.regional-header .header-inner{gap:1rem;min-height:62px}.regional-header .wordmark{font-size:.9rem}.region-nav{gap:1.4rem;width:calc(100% - 32px);min-height:48px}.region-nav a{font-size:.78rem}.compact-hero{padding:3.5rem 16px 3rem}.compact-hero h1{font-size:clamp(3.2rem,11.3vw,4.4rem)}.world-heading{display:block}.world-heading p{margin-top:.65rem}.world-grid{grid-template-columns:1fr;gap:.75rem}.world-card{min-height:0;padding:1.1rem}.world-card h3{font-size:2rem}.secondary{display:block;margin:1rem 0 0}.world{padding:2rem 0}.archive-tabs{gap:.8rem}.archive-tabs a{font-size:.78rem}}
 
+
+
+/* Editorial front page: the complete current summary of each region. */
+.portal-hero{background:var(--wash);padding:clamp(2.5rem,5vw,4.25rem) 0}
+.portal-hero h1{max-width:900px;font-size:clamp(3.4rem,7.5vw,6.6rem);line-height:.94;margin:0 0 1.25rem}
+.portal-hero .intro{margin:0;max-width:700px}
+.portal-editions{padding:2.8rem 0 3.5rem}
+.portal-section-title{font-size:clamp(2rem,3.5vw,2.9rem);margin:0 0 1.5rem}
+.portal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.portal-card{--region-wash:#f0e6d5;--region-accent:#9a6d38;display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);background:#fbfaf6}
+.portal-card.nederland-europa{grid-column:1/-1;--region-wash:#e0e9e0;--region-accent:#315449;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr)}
+.portal-card.verenigde-staten{--region-wash:#e1e8ec;--region-accent:#637d8c}
+.portal-card.zuid-amerika{--region-wash:#e9e3d9;--region-accent:#8c654f}
+.portal-card.afrika{--region-wash:#e5ead8;--region-accent:#69764b}
+.portal-card-header{padding:1.5rem 1.65rem 1.35rem;border-top:4px solid var(--region-accent);background:var(--region-wash)}
+.portal-card-header h2{margin:0 0 .85rem;font-size:clamp(2.3rem,4vw,3.4rem);line-height:1}
+.portal-card-header h2 a{text-decoration:none}
+.portal-card-header h2 a:hover{text-decoration:underline;text-underline-offset:.14em;text-decoration-thickness:1px}
+.portal-date,.portal-period{font-size:.78rem;color:#435149;line-height:1.5;margin:0}
+.portal-date{font-weight:700}
+.portal-period{margin-top:.3rem}
+.portal-copy,.portal-empty{padding:1.4rem 1.65rem 0;font-size:.96rem;line-height:1.8;overflow-wrap:anywhere}
+.portal-copy p{margin:0 0 1.05rem}
+.portal-copy a{color:var(--moss);text-decoration-thickness:1px;text-underline-offset:.17em}
+.portal-card-links{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem;border-top:1px solid var(--line);margin:auto 1.65rem 0;padding:1.15rem 0}
+.portal-card.nederland-europa .portal-card-header{grid-row:1/3}
+.portal-card.nederland-europa .portal-copy{padding:1.65rem 2rem .5rem;max-width:760px}
+.portal-card.nederland-europa .portal-card-links{margin:0 2rem}
+.portal-read{font-size:.85rem;font-weight:700;color:var(--moss);text-decoration:none}
+.portal-read span{margin-left:.3rem;font-size:1.15em}
+.portal-read:hover,.portal-archive:hover{text-decoration:underline}
+.portal-archive{font-size:.8rem;color:var(--muted);text-underline-offset:.2em}
+.portal-about{border-top:1px solid var(--line);padding:3.5rem 0}
+.portal-about h2{font-size:clamp(2.5rem,4vw,3.5rem)}
+@media(max-width:720px){
+  .portal-hero h1{font-size:clamp(3.2rem,11.3vw,4.4rem)}
+  .portal-editions{padding:2rem 0 2.5rem}
+  .portal-grid{grid-template-columns:1fr;gap:1rem}
+  .portal-card.nederland-europa{display:flex}
+  .portal-card-header{padding:1.15rem 1.2rem}
+  .portal-copy,.portal-empty,.portal-card.nederland-europa .portal-copy{padding:1.15rem 1.2rem 0;font-size:.95rem}
+  .portal-card-links,.portal-card.nederland-europa .portal-card-links{margin:0 1.2rem}
+  .portal-about{padding:2.5rem 0;gap:1.5rem}
+}

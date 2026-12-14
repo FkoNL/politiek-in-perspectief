@@ -1,7 +1,8 @@
-import { access, mkdir, readdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { renderStory, storyId } from "./render-story.mjs";
 import { decorateNlEdition, decorateNlArchive } from "./region-layout.mjs";
+import { writeNlCurrent } from "./build-homepage.mjs";
 
 const root = process.cwd();
 const editionDirectory = path.join(root, "edities");
@@ -198,15 +199,9 @@ ${storiesHtml}
 <section class="about shell" id="over"><p class="eyebrow">OVER DIT PROJECT</p><h2>Minder haast. Meer begrip.</h2><p>Politiek in Perspectief is een onafhankelijke, toegankelijke leesgids voor mensen die de Nederlandse politiek willen volgen zonder meegetrokken te worden in de waan van de dag.</p><p>We scheiden feiten, duiding en open vragen. Zo blijft er ruimte om zelf een oordeel te vormen.</p></section></main><footer class="site-footer"><div class="shell footer-inner"><p>Politiek in Perspectief</p><nav aria-label="Luisteren en volgen"><a href="https://podcasts.apple.com/nl/podcast/politiek-in-perspectief/id6827139253">Apple Podcasts</a> · <a href="https://www.instagram.com/politiekinperspectief/">Instagram</a></nav><p>Deze site is met AI gegenereerd op basis van menselijke instructies.</p></div></footer></body></html>`;
 
 await mkdir(editionDirectory, { recursive: true });
-const firstEdition = path.join(editionDirectory, "2026-10-19.html");
-try {
-  await access(firstEdition);
-} catch {
-  const existingIndex = await readFile(path.join(root, "index.html"), "utf8");
-  await writeFile(firstEdition, existingIndex.replaceAll('href="assets/styles.css"', 'href="../assets/styles.css"').replaceAll('href="index.html"', 'href="../index.html"').replaceAll('href="archief.html"', 'href="../archief.html"'));
-}
-await writeFile(path.join(root, "index.html"), decorateNlEdition(page, { home: true }));
 await writeFile(path.join(editionDirectory, `${editionId}.html`), decorateNlEdition(page.replaceAll('href="assets/styles.css"', 'href="../assets/styles.css"').replaceAll('href="index.html"', 'href="../index.html"').replaceAll('href="archief.html"', 'href="../archief.html"').replaceAll('src="assets/', 'src="../assets/'), { prefix: '../' }));
+
+await writeNlCurrent(root);
 
 const files = (await readdir(editionDirectory)).filter((file) => /^\d{4}-\d{2}-\d{2}\.html$/.test(file)).sort().reverse();
 const archiveItems = await Promise.all(files.map(async (file) => {
@@ -218,4 +213,5 @@ const archive = `<!doctype html><html lang="nl"><head><meta charset="utf-8"><met
 await writeFile(path.join(root, "archief.html"), decorateNlArchive(archive));
 
 console.log(`Weekeditie ${editionId} aangemaakt met ${sources.size} bronvermeldingen.`);
+
 

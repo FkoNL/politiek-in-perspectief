@@ -32,6 +32,12 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: ${{ inputs.ref || github.sha }}
+      - name: Gebruik Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Bouw de actuele voorpagina
+        run: node scripts/build-homepage.mjs
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site
@@ -41,3 +47,4 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+

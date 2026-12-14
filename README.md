@@ -64,3 +64,10 @@ Voor een handmatige run selecteer je het gewenste katern onder Actions en kies j
 ### Alle regionale katernen tegelijk inhalen
 Gebruik de workflow **Maak alle regionale katernen (inhaalrun)** om de vier regio’s voor dezelfde verslagweek te genereren. Bestaande edities worden niet opnieuw gemaakt. Deze workflow publiceert de complete site eenmaal nadat de generatiejobs zijn afgerond; de afzonderlijke weekworkflows houden hun normale eigen publicatie.
 
+
+
+### Voorpagina: alle vijf actuele samenvattingen
+
+De voorpagina is een overzicht van de volledig gepubliceerde samenvattingen, met de eigen publicatiedatum en verslagperiode per katern. Nederland & Europa loopt onder `katernen/nederland-europa/index.html`; het bestaande Nederlandse archief blijft onder `archief.html`, inclusief alle oorspronkelijke gedateerde edities in `edities/`. De internationale indexen en archieven behouden hun bestaande adressen.
+
+Bij iedere Pages-deployment draait `node scripts/build-homepage.mjs`. Het script gebruikt de bestaande HTML (geen OpenAI-aanroep), kiest de nieuwste gedateerde Nederlandse editie, en neemt de actuele regionale indexen over. Zo wordt de voorpagina ververst ook als de publicaties op verschillende dagen plaatsvinden. De in Git opgeslagen voorpagina is een momentopname; de live voorpagina wordt altijd tijdens de deployment opgebouwd. De podcast en Instagram blijven op de bestaande Nederlandse gedateerde editie gebaseerd. Lokaal opnieuw opbouwen: `node scripts/build-homepage.mjs`.

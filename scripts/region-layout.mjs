@@ -8,13 +8,13 @@ function renderInlineCitations(value) {
     (_, title, url) => '<a href="'+url+'" rel="noopener noreferrer">'+title+'</a>');
 }
 
-const rootLink = (id, prefix) => id === 'nederland-europa' ? prefix+'index.html' : prefix+'katernen/'+id+'/index.html';
-const archiveLink = (id, prefix) => id === 'nederland-europa' ? prefix+'archief.html' : prefix+'katernen/'+id+'/archief.html';
+const rootLink = (id, prefix) => id === 'home' ? prefix+'index.html' : prefix+'katernen/'+id+'/index.html';
+const archiveLink = (id, prefix) => ['home','nederland-europa'].includes(id) ? prefix+'archief.html' : prefix+'katernen/'+id+'/archief.html';
 const allIds = ['nederland-europa', ...regionIds];
-const name = id => id === 'nederland-europa' ? 'Nederland & Europa' : getRegion(id).title;
+const name = id => id === 'home' ? 'Voorpagina' : id === 'nederland-europa' ? 'Nederland & Europa' : getRegion(id).title;
 
 export function siteHeader({id='nederland-europa', prefix='', archive=false}={}) {
-  return '<header class="site-header regional-header"><div class="shell header-inner"><a class="wordmark" href="'+prefix+'index.html">Politiek <span>in Perspectief</span></a><nav class="masthead-nav" aria-label="Algemeen"><a '+(archive?'aria-current="page" ':'')+'href="'+archiveLink(id,prefix)+'">Archief</a><a href="'+prefix+'index.html#over">Over</a></nav></div><div class="region-bar"><nav class="shell region-nav" aria-label="Katernen">'+allIds.map(x=>'<a '+(x===id?'aria-current="page" ':'')+'href="'+rootLink(x,prefix)+'">'+esc(name(x))+'</a>').join('')+'</nav></div></header>';
+  return '<header class="site-header regional-header"><div class="shell header-inner"><a class="wordmark" href="'+prefix+'index.html">Politiek <span>in Perspectief</span></a><nav class="masthead-nav" aria-label="Algemeen"><a '+(archive?'aria-current="page" ':'')+'href="'+archiveLink(id,prefix)+'">Archief</a><a href="'+prefix+'index.html#over">Over</a></nav></div><div class="region-bar"><nav class="shell region-nav" aria-label="Katernen">'+['home',...allIds].map(x=>'<a '+(x===id?'aria-current="page" ':'')+'href="'+rootLink(x,prefix)+'">'+esc(name(x))+'</a>').join('')+'</nav></div></header>';
 }
 export function archiveTabs(id='nederland-europa',prefix='') {
   return '<nav class="archive-tabs" aria-label="Kies katern">'+allIds.map(x=>'<a '+(x===id?'aria-current="page" ':'')+'href="'+archiveLink(x,prefix)+'">'+esc(name(x))+'</a>').join('')+'</nav>';
@@ -34,7 +34,7 @@ export function decorateNlArchive(html) {
   return html.replace(/<header class="site-header">[\s\S]*?<\/header>/,siteHeader({archive:true}))
     .replace('<section class="archive-list"',archiveTabs()+'<section class="archive-list"');
 }
-const footer=()=>'<footer class="site-footer"><div class="shell footer-inner"><p>Politiek in Perspectief</p><nav aria-label="Luisteren en volgen"><a href="https://podcasts.apple.com/nl/podcast/politiek-in-perspectief/id6827139253">Apple Podcasts</a> · <a href="https://www.instagram.com/politiekinperspectief/">Instagram</a></nav><p>Deze site is met AI gegenereerd op basis van menselijke instructies.</p></div></footer>';
+export const footer=()=>'<footer class="site-footer"><div class="shell footer-inner"><p>Politiek in Perspectief</p><nav aria-label="Luisteren en volgen"><a href="https://podcasts.apple.com/nl/podcast/politiek-in-perspectief/id6827139253">Apple Podcasts</a> · <a href="https://www.instagram.com/politiekinperspectief/">Instagram</a></nav><p>Deze site is met AI gegenereerd op basis van menselijke instructies.</p></div></footer>';
 function doc({title,description,prefix,id,archive=false,content}) {
   return '<!doctype html>\n<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="'+esc(description)+'"><title>'+esc(title)+' — Politiek in Perspectief</title><link rel="stylesheet" href="'+prefix+'assets/styles.css"></head><body><a class="skip-link" href="#inhoud">Direct naar de inhoud</a>'+siteHeader({id,prefix,archive})+'<main id="inhoud">'+content+'</main>'+footer()+'</body></html>\n';
 }
@@ -60,4 +60,5 @@ export function renderRegionArchive(id,entries=[]) {
   const items=entries.length?entries.map(e=>'<article class="archive-item"><div><p class="eyebrow">'+esc(e.range)+'</p><h2>'+esc(r.title)+', in perspectief</h2><p>Een wekelijkse editie met politieke context, open vragen en bronnen.</p></div><a class="text-link" href="edities/'+esc(e.id)+'.html">Lees editie <span aria-hidden="true">→</span></a></article>').join(''):'<article class="empty-archive"><h2>De eerste editie volgt.</h2><p>Nieuwe weekedities verschijnen hier zodra het katern van start gaat.</p></article>';
   return doc({title:'Archief · '+r.title,description:'Het archief van '+r.title+'.',prefix,id,archive:true,content:'<div class="shell archive"><div class="archive-intro"><p class="eyebrow">ALLE EDITIES</p><h1>Archief</h1><p class="intro">Een groeiende verzameling van rustige, wekelijkse politieke context.</p></div>'+archiveTabs(id,prefix)+'<section class="archive-list" aria-label="Edities">'+items+'</section><p class="archive-note">Nieuwe edities verschijnen op '+r.day+'.</p></div>'});
 }
+
 
