@@ -1,6 +1,7 @@
 import { access, mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { renderStory, storyId } from "./render-story.mjs";
+import { decorateNlEdition, decorateNlArchive } from "./region-layout.mjs";
 
 const root = process.cwd();
 const editionDirectory = path.join(root, "edities");
@@ -204,8 +205,8 @@ try {
   const existingIndex = await readFile(path.join(root, "index.html"), "utf8");
   await writeFile(firstEdition, existingIndex.replaceAll('href="assets/styles.css"', 'href="../assets/styles.css"').replaceAll('href="index.html"', 'href="../index.html"').replaceAll('href="archief.html"', 'href="../archief.html"'));
 }
-await writeFile(path.join(root, "index.html"), page);
-await writeFile(path.join(editionDirectory, `${editionId}.html`), page.replaceAll('href="assets/styles.css"', 'href="../assets/styles.css"').replaceAll('href="index.html"', 'href="../index.html"').replaceAll('href="archief.html"', 'href="../archief.html"').replaceAll('src="assets/', 'src="../assets/'));
+await writeFile(path.join(root, "index.html"), decorateNlEdition(page, { home: true }));
+await writeFile(path.join(editionDirectory, `${editionId}.html`), decorateNlEdition(page.replaceAll('href="assets/styles.css"', 'href="../assets/styles.css"').replaceAll('href="index.html"', 'href="../index.html"').replaceAll('href="archief.html"', 'href="../archief.html"').replaceAll('src="assets/', 'src="../assets/'), { prefix: '../' }));
 
 const files = (await readdir(editionDirectory)).filter((file) => /^\d{4}-\d{2}-\d{2}\.html$/.test(file)).sort().reverse();
 const archiveItems = await Promise.all(files.map(async (file) => {
@@ -214,6 +215,7 @@ const archiveItems = await Promise.all(files.map(async (file) => {
   return `<article class="archive-item"><div><p class="eyebrow">${escape(title)}</p><h2>De week, in het juiste perspectief</h2><p>Een wekelijkse editie met politieke context, open vragen en bronnen.</p></div><a class="text-link" href="edities/${file}">Lees editie <span aria-hidden="true">→</span></a></article>`;
 }));
 const archive = `<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Het archief van Politiek in Perspectief."><title>Archief — Politiek in Perspectief</title><link rel="stylesheet" href="assets/styles.css"></head><body><a class="skip-link" href="#inhoud">Direct naar de inhoud</a><header class="site-header"><div class="shell header-inner"><a class="wordmark" href="index.html">Politiek <span>in Perspectief</span></a><nav aria-label="Hoofdnavigatie"><a href="index.html">Deze week</a><a aria-current="page" href="archief.html">Archief</a><a href="index.html#over">Over</a></nav></div></header><main id="inhoud" class="shell archive"><div class="archive-intro"><p class="eyebrow">ALLE EDITIES</p><h1>Archief</h1><p class="intro">Een groeiende verzameling van rustige, wekelijkse politieke context.</p></div><section class="archive-list" aria-label="Edities">${archiveItems.join("\n")}</section><p class="archive-note">Nieuwe edities verschijnen automatisch op maandagochtend.</p></main><footer class="site-footer"><div class="shell footer-inner"><p>Politiek in Perspectief</p><nav aria-label="Luisteren en volgen"><a href="https://podcasts.apple.com/nl/podcast/politiek-in-perspectief/id6827139253">Apple Podcasts</a> · <a href="https://www.instagram.com/politiekinperspectief/">Instagram</a></nav><p>Deze site is met AI gegenereerd op basis van menselijke instructies.</p></div></footer></body></html>`;
-await writeFile(path.join(root, "archief.html"), archive);
+await writeFile(path.join(root, "archief.html"), decorateNlArchive(archive));
 
 console.log(`Weekeditie ${editionId} aangemaakt met ${sources.size} bronvermeldingen.`);
+

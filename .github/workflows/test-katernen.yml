@@ -1,0 +1,26 @@
+name: Controleer regionale katernen
+on:
+  pull_request:
+    paths:
+      - 'scripts/region*.mjs'
+      - 'scripts/generate-regional-edition.mjs'
+      - 'scripts/generate-weekly-edition.mjs'
+      - 'scripts/render-story.mjs'
+      - 'tests/regions.test.mjs'
+      - 'prompts/regions/**'
+      - 'katernen/**'
+      - 'assets/styles.css'
+      - '.github/workflows/*katern*.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test tests/regions.test.mjs
+      - run: node --check scripts/generate-weekly-edition.mjs
