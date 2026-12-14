@@ -60,3 +60,13 @@ test('Generatie schrijft alleen regionale bestanden; herhaling bespaart API; ach
  await assert.rejects(generateRegional({id:'azie-india',date:'2026-12-16',regenerate:true,root,apiKey:'test',fetchImpl:invalid}));
  assert.match(await readFile(path.join(root,'katernen','azie-india','index.html'),'utf8'),/Testbericht/);
 });
+
+test('Markdown-bronverwijzingen in samenvatting en vooruitblik worden veilige links',()=>{
+  const edition=fixture('azie-india');
+  edition.summary='Samenvatting ([bron](https://example.org/?a=1&b=2))';
+  edition.outlook=['Volg dit [bron](https://example.org/agenda)'];
+  const html=renderRegion({id:'azie-india',edition,period});
+  assert.match(html,/href="https:\/\/example\.org\/\?a=1&amp;b=2"/);
+  assert.match(html,/href="https:\/\/example\.org\/agenda"/);
+  assert.doesNotMatch(html,/\[bron\]\(/);
+});

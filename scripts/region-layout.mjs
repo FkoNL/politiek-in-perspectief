@@ -1,6 +1,13 @@
 import { regions, regionIds, getRegion, escapeHtml as esc, regionSlug } from './regions.mjs';
 import { renderStory } from './render-story.mjs';
 
+// Web-search output can include Markdown citations despite the JSON prompt.
+// Escape all content first, then render only HTTPS citations as safe links.
+function renderInlineCitations(value) {
+  return esc(value).replace(/\[([^\]\r\n<>]+)\]\((https:\/\/[^\s<>)]+)\)/g,
+    (_, title, url) => '<a href="'+url+'" rel="noopener noreferrer">'+title+'</a>');
+}
+
 const rootLink = (id, prefix) => id === 'nederland-europa' ? prefix+'index.html' : prefix+'katernen/'+id+'/index.html';
 const archiveLink = (id, prefix) => id === 'nederland-europa' ? prefix+'archief.html' : prefix+'katernen/'+id+'/archief.html';
 const allIds = ['nederland-europa', ...regionIds];
@@ -45,7 +52,7 @@ export function renderRegion({id,edition=null,period=null,dated=false}) {
   const stories=groups.map(([s,items])=>'<section class="news-section" id="'+regionSlug(s)+'"><div class="section-inner"><p class="eyebrow">'+esc(s)+'</p><h2>'+esc(s)+'</h2>'+items.map((story,i)=>renderStory(story,i).replace(/<article class="news-item" id="[^"]+"/,'<article class="news-item" id="'+storyId(s,i)+'"')).join('\n')+'</div></section>').join('\n');
   const sources=new Map(edition.stories.flatMap(s=>s.sources).map(s=>[s.url,s.title]));
   const sourceHtml='<details class="sources shell"><summary>Bronnen bij deze editie</summary><ul>'+[...sources].map(([url,title])=>'<li><a href="'+esc(url)+'" rel="noopener noreferrer">'+esc(title)+'</a></li>').join('')+'</ul></details>';
-  const content=hero+'<section class="brief shell" id="samenvatting"><div class="brief-label"><p class="eyebrow">IN ÉÉN MINUUT</p><h2>De samenvatting</h2></div><div class="brief-copy"><p>'+esc(edition.summary)+'</p></div></section>'+navigation+contents+stories+'<section class="outlook shell" id="vooruitblik"><p class="eyebrow">VOORUITBLIK</p><h2>Waar we op letten</h2><ol>'+edition.outlook.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol></section>'+sourceHtml;
+  const content=hero+'<section class="brief shell" id="samenvatting"><div class="brief-label"><p class="eyebrow">IN ÉÉN MINUUT</p><h2>De samenvatting</h2></div><div class="brief-copy"><p>'+renderInlineCitations(edition.summary)+'</p></div></section>'+navigation+contents+stories+'<section class="outlook shell" id="vooruitblik"><p class="eyebrow">VOORUITBLIK</p><h2>Waar we op letten</h2><ol>'+edition.outlook.map(x=>'<li>'+renderInlineCitations(x)+'</li>').join('')+'</ol></section>'+sourceHtml;
   return doc({title:r.title+' · '+period.range,description:r.intro,prefix,id,content});
 }
 export function renderRegionArchive(id,entries=[]) {
