@@ -1,0 +1,43 @@
+{
+  "edition": "2026-12-20",
+  "source_sha256": "b5ff23b0389e9902e0c517fed32b3ec29698f1411f45f480863873b203556996",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "caption": "Deze week steunde de Tweede Kamer voorstellen over stikstofsturing en de Wmo-bijdrage; beide moeten nog langs de Eerste Kamer. In Europa gingen de toetredingsonderhandelingen met Oekraïne verder en kwamen een breed voorstel voor de circulaire economie en een beperktere aangenomen maatregel samen. Besluiten en voorstellen zijn nog niet hetzelfde als uitvoering of bewezen resultaat.\n\nVolledig overzicht en bronnen via de link in bio.",
+  "content": {
+    "intro": "Stikstof, Wmo-bijdrage, Oekraïense toetredingsonderhandelingen en circulaire economie.",
+    "caption": "Deze week steunde de Tweede Kamer voorstellen over stikstofsturing en de Wmo-bijdrage; beide moeten nog langs de Eerste Kamer. In Europa gingen de toetredingsonderhandelingen met Oekraïne verder en kwamen een breed voorstel voor de circulaire economie en een beperktere aangenomen maatregel samen. Besluiten en voorstellen zijn nog niet hetzelfde als uitvoering of bewezen resultaat.\n\nVolledig overzicht en bronnen via de link in bio.",
+    "cards": [
+      {
+        "headline": "Nieuwe stikstofwet aangenomen door de Tweede Kamer",
+        "body": "De Tweede Kamer nam op 17 december de spoedwet aan: wettelijke doelen voor stikstofdepositie worden vervangen door doelen voor uitstoot. Amendementen voegen onder meer uitvoeringsvoorwaarden en rapportage toe. Minder uitstoot, natuurherstel en juridisch houdbare vergunningen zijn nog niet aangetoond.",
+        "status": "Tweede Kamer aangenomen; Eerste Kamer te",
+        "footer": "De Eerste Kamer moet het voorstel nog behandelen. De bespreking op 12 januari gaat over de procedure, niet over een vastgelegde datum voor e"
+      },
+      {
+        "headline": "Wmo-bijdrage naar inkomen en vermogen krijgt steun",
+        "body": "De Tweede Kamer stemde in met vervanging van het vaste Wmo-abonnementstarief door een inkomens- en vermogensafhankelijke bijdrage. Het kabinet mikt op invoering op 1 januari 2028. De Kamer vroeg ook aandacht voor zorgmijding, meerkosten door een beperking en uitvoeringsproblemen.",
+        "status": "Tweede Kamer aangenomen; Eerste Kamer te",
+        "footer": "Behandeling door de Eerste Kamer moet nog volgen. Wachttijden, afzien van noodzakelijke hulp en financiële gevolgen blijven belangrijke meet"
+      },
+      {
+        "headline": "EU opent alle onderhandelingsclusters met Oekraïne",
+        "body": "De EU en Oekraïne openden de twee resterende clusters in de toetredingsonderhandelingen; daarmee zijn alle zes geopend. De Raad nam ook een 22ste sanctiepakket tegen Rusland aan en verlengde de economische sancties tot eind december 2029.",
+        "status": "Raad: clusters open; sancties aangenomen",
+        "footer": "Geopende clusters betekenen geen lidmaatschap of vastgelegde toetredingsdatum. Uitvoering van hervormingen en handhaving van sancties zijn"
+      },
+      {
+        "headline": "Circulaire economie: breed voorstel, beperkte maatregel aangenomen",
+        "body": "De Europese Commissie stelde de Circular Economy Act voor, met onder meer geharmoniseerde regels en meer hergebruik en recycling. De geraamde besparingen zijn verwachtingen. De Raad nam daarnaast tijdelijke verlichting aan van de plicht voor kleine partijen om in andere lidstaten een vertegenwoordiger voor verpakkingsverantwoordelijkheid aan te ste",
+        "status": "Voorstel; beperkte maatregel aangenomen",
+        "footer": "Over het brede pakket moeten Parlement en Raad nog onderhandelen. De aangenomen verlichting gaat over de vertegenwoordigersplicht, niet over"
+      }
+    ]
+  }
+}
