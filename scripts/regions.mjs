@@ -1,27 +1,27 @@
 export const regions = Object.freeze({
   'azie-india': {
-    title: 'Azië & India', day: 'woensdag', accent: 'azie-india',
+    title: 'Azië & India', day: 'maandag', accent: 'azie-india',
     description: 'India, China, Japan en andere Aziatische landen. Bestuur, economie en internationale verhoudingen.',
     intro: 'De belangrijkste politieke ontwikkelingen in India, Oost- en Zuidoost-Azië. Wat er verandert, wie het raakt en wat nog openligt.',
     sections: ['India', 'Oost-Azië', 'Zuidoost-Azië', 'Overig Azië & regionale samenwerking'],
     prompt: 'asia-india.md'
   },
   'verenigde-staten': {
-    title: 'Verenigde Staten', day: 'dinsdag', accent: 'verenigde-staten',
+    title: 'Verenigde Staten', day: 'maandag', accent: 'verenigde-staten',
     description: 'Washington, de deelstaten en de Amerikaanse rol in de wereld.',
     intro: 'Een rustig overzicht van de Amerikaanse politiek, met oog voor het Congres, de regering, rechtspraak en de deelstaten.',
     sections: ['Federale politiek', 'Deelstaten & samenleving', 'Buitenlands beleid'],
     prompt: 'united-states.md'
   },
   'zuid-amerika': {
-    title: 'Zuid-Amerika', day: 'donderdag', accent: 'zuid-amerika',
+    title: 'Zuid-Amerika', day: 'maandag', accent: 'zuid-amerika',
     description: 'Politieke ontwikkelingen, democratie, economie en regionale samenwerking.',
     intro: 'De politieke week in Zuid-Amerika, vanuit de landen zelf. Van bestuur en economie tot de rechtsstaat en regionale samenwerking.',
     sections: ['Landen & bestuur', 'Economie & samenleving', 'Regionale samenwerking'],
     prompt: 'south-america.md'
   },
   'afrika': {
-    title: 'Afrika', day: 'vrijdag', accent: 'afrika',
+    title: 'Afrika', day: 'maandag', accent: 'afrika',
     description: 'Politiek, democratie, economie en regionale samenwerking op het Afrikaanse continent.',
     intro: 'De politieke week in Afrika, vanuit de landen zelf. Van bestuur en maatschappelijke ontwikkelingen tot economie en regionale samenwerking.',
     sections: ['Noord-Afrika', 'West-Afrika', 'Centraal-Afrika', 'Oost-Afrika', 'Zuidelijk Afrika', 'Continentale & regionale samenwerking'],

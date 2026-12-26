@@ -1,10 +1,15 @@
-name: Maak alle regionale katernen (inhaalrun)
+name: Maak en publiceer alle regionale katernen
 
 on:
   push:
     branches: [main]
     paths:
       - '.github/regionale-inhaal-trigger.txt'
+  schedule:
+    # Maandag rond 01:15 Nederlandse tijd (zomer- en wintertijd).
+    # Beide UTC-momenten mogen uitvoeren; een bestaande editie wordt niet opnieuw gemaakt.
+    - cron: "15 23 * * 0"
+    - cron: "15 0 * * 1"
   workflow_dispatch:
     inputs:
       edition_date:

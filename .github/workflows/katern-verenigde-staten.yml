@@ -1,11 +1,6 @@
 name: Maak en publiceer katern Verenigde Staten
 
 on:
-  schedule:
-    # Twee UTC-momenten voor zomer- en wintertijd; bestaande edities worden overgeslagen.
-    # Vertraagde GitHub Actions-runs worden niet vanwege het tijdstip afgewezen.
-    - cron: "15 23 * * 1"
-    - cron: "15 0 * * 2"
   workflow_dispatch:
     inputs:
       edition_date:

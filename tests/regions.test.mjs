@@ -19,6 +19,8 @@ const mock=id=>async(_url,request)=>{
 test('Alle weekdagen gebruiken de laatst voltooide maandag-zondagweek',()=>{
  for(const d of ['2026-12-14','2026-12-15','2026-12-16','2026-12-17','2026-12-18','2026-12-20'])assert.equal(publicationDate(d).id,'2026-12-13');
  assert.equal(publicationDate('2026-12-21').id,'2026-12-20');
+ assert.equal(publicationDate('2026-12-28').id,'2026-12-27');
+ assert.equal(publicationDate('2027-01-04').id,'2027-01-03');
  assert.throws(()=>publicationDate('2026-02-30'));
  assert.throws(()=>getRegion('__proto__'));
 });
@@ -26,6 +28,8 @@ test('Layout en archieven hebben geldige regionale relatieve links en unieke ond
  for(const id of regionIds){
    const home=renderRegion({id}),dated=renderRegion({id,period,edition:fixture(id),dated:true}),archive=renderRegionArchive(id,[{id:period.id,range:period.range}]);
    assert.match(home,/De eerste editie volgt/);
+   assert.match(home,/Nieuwe edities verschijnen op maandag/);
+   assert.match(archive,/Nieuwe edities verschijnen op maandag/);
    assert.match(dated,/href="\.\.\/\.\.\/\.\.\/assets\/styles.css"/);
    assert.match(dated,/Feiten &lt;test&gt;/);
    assert.match(archive,/href="edities\/2026-12-13.html"/);
@@ -38,7 +42,7 @@ test('Nederlandse homepage en archief behouden inhoud en voegen regionale links 
  const home=decorateNlEdition(input,{home:true});assert.match(home,/Oorspronkelijk artikel/);assert.match(home,/Ook in perspectief/);
  const historic=decorateNlEdition(input,{prefix:'../'});assert.match(historic,/\.\.\/katernen\/azie-india\/index.html/);assert.doesNotMatch(historic,/Ook in perspectief/);
  const archive=decorateNlArchive('<header class="site-header"></header><section class="archive-list">Oud archief</section>');
- assert.match(archive,/Oud archief/);assert.match(archive,/katernen\/zuid-amerika\/archief.html/);assert.match(archive,/katernen\/afrika\/archief.html/);assert.match(home,/katernen\/afrika\/index.html/);assert.equal(getRegion('afrika').day,'vrijdag');
+ assert.match(archive,/Oud archief/);assert.match(archive,/katernen\/zuid-amerika\/archief.html/);assert.match(archive,/katernen\/afrika\/archief.html/);assert.match(home,/katernen\/afrika\/index.html/);for(const id of regionIds)assert.equal(getRegion(id).day,'maandag');
 });
 test('Generatie schrijft alleen regionale bestanden; herhaling bespaart API; achteraf inhalen vervangt nieuwste editie niet',async t=>{
  const root=await mkdtemp(path.join(os.tmpdir(),'pip-region-'));t.after(()=>rm(root,{recursive:true,force:true}));

@@ -50,19 +50,21 @@ De openbare feed staat op `https://politiekinperspectief.nl/podcast.xml`. Elke g
 ## Internationale katernen
 De hoofdeditie Nederland & Europa behoudt de bestaande maandagworkflow, podcast en Instagram. De vier internationale katernen worden alleen op de website gepubliceerd:
 
-- Dinsdag: Verenigde Staten (`katernen/verenigde-staten/`)
-- Woensdag: Azië & India (`katernen/azie-india/`)
-- Donderdag: Zuid-Amerika (`katernen/zuid-amerika/`)
-- Vrijdag: Afrika (`katernen/afrika/`)
+- Verenigde Staten (`katernen/verenigde-staten/`)
+- Azië & India (`katernen/azie-india/`)
+- Zuid-Amerika (`katernen/zuid-amerika/`)
+- Afrika (`katernen/afrika/`)
 
-De wrappers starten rond 01:15 Nederlandse tijd met twee UTC-crons voor zomer- en wintertijd; GitHub Actions kan vertraagd starten. Een bestaande editie wordt vóór een nieuwe API-aanroep herkend. Alle katernen behandelen dezelfde laatst voltooide maandag-zondagweek. Elke regio heeft een eigen index, archief en gedateerde editie. Achteraf inhalen wijzigt de nieuwste editie niet wanneer er al een recentere editie is.
+Alle vier verschijnen op maandag, net als Nederland & Europa.
+
+De gezamenlijke regionale workflow start op maandag rond 01:15 Nederlandse tijd met twee UTC-crons voor zomer- en wintertijd; GitHub Actions kan vertraagd starten. De vier katernen worden achter elkaar gegenereerd en de site daarna eenmaal gepubliceerd. De afzonderlijke workflows zijn alleen voor handmatige runs of bestaande hersteltriggers. Een bestaande editie wordt vóór een nieuwe API-aanroep herkend. Alle katernen behandelen dezelfde laatst voltooide maandag-zondagweek. Elke regio heeft een eigen index, archief en gedateerde editie. Achteraf inhalen wijzigt de nieuwste editie niet wanneer er al een recentere editie is.
 
 De gezamenlijke redactionele uitgangspunten en de afzonderlijke regioprompts staan in `prompts/regions/`. De generator gebruikt de bestaande OpenAI-sleutel, verplicht webonderzoek en hergebruikt de artikelvormgeving. De nieuwe katernen starten zonder eigen illustratie of podcast/Instagram-publicatie.
 
 Voor een handmatige run selecteer je het gewenste katern onder Actions en kies je Run workflow op main. Een lege datum betekent vandaag in Europe/Amsterdam; een bestaande editie wordt alleen opnieuw gegenereerd als je de herzieningsoptie selecteert. Tests zonder API-aanroepen: `node --test tests/regions.test.mjs`.
 
-### Alle regionale katernen tegelijk inhalen
-Gebruik de workflow **Maak alle regionale katernen (inhaalrun)** om de vier regio’s voor dezelfde verslagweek te genereren. Bestaande edities worden niet opnieuw gemaakt. Deze workflow publiceert de complete site eenmaal nadat de generatiejobs zijn afgerond; de afzonderlijke weekworkflows houden hun normale eigen publicatie.
+### Alle regionale katernen wekelijks publiceren of inhalen
+De workflow **Maak en publiceer alle regionale katernen** draait automatisch op maandag en is ook handmatig te starten voor een bepaalde verslagweek. Bestaande edities worden niet opnieuw gemaakt. Deze workflow publiceert de complete site eenmaal nadat de generatiejobs zijn afgerond; de afzonderlijke regionale workflows blijven beschikbaar voor handmatige runs.
 
 
 
@@ -70,4 +72,4 @@ Gebruik de workflow **Maak alle regionale katernen (inhaalrun)** om de vier regi
 
 De voorpagina is een overzicht van de volledig gepubliceerde samenvattingen, met de eigen publicatiedatum en verslagperiode per katern. Nederland & Europa loopt onder `katernen/nederland-europa/index.html`; het bestaande Nederlandse archief blijft onder `archief.html`, inclusief alle oorspronkelijke gedateerde edities in `edities/`. De internationale indexen en archieven behouden hun bestaande adressen.
 
-Bij iedere Pages-deployment draait `node scripts/build-homepage.mjs`. Het script gebruikt de bestaande HTML (geen OpenAI-aanroep), kiest de nieuwste gedateerde Nederlandse editie, en neemt de actuele regionale indexen over. Zo wordt de voorpagina ververst ook als de publicaties op verschillende dagen plaatsvinden. De in Git opgeslagen voorpagina is een momentopname; de live voorpagina wordt altijd tijdens de deployment opgebouwd. De podcast en Instagram blijven op de bestaande Nederlandse gedateerde editie gebaseerd. Lokaal opnieuw opbouwen: `node scripts/build-homepage.mjs`.
+Bij iedere Pages-deployment draait `node scripts/build-homepage.mjs`. Het script gebruikt de bestaande HTML (geen OpenAI-aanroep), kiest de nieuwste gedateerde Nederlandse editie, en neemt de actuele regionale indexen over. Zo wordt de voorpagina ververst ook bij afzonderlijke of vertraagde publicaties. De in Git opgeslagen voorpagina is een momentopname; de live voorpagina wordt altijd tijdens de deployment opgebouwd. De podcast en Instagram blijven op de bestaande Nederlandse gedateerde editie gebaseerd. Lokaal opnieuw opbouwen: `node scripts/build-homepage.mjs`.

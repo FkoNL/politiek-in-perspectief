@@ -5,11 +5,6 @@ on:
     branches: [main]
     paths:
       - '.github/afrika-editie-trigger.txt'
-  schedule:
-    # Twee UTC-momenten voor zomer- en wintertijd; bestaande edities worden overgeslagen.
-    # Vertraagde GitHub Actions-runs worden niet vanwege het tijdstip afgewezen.
-    - cron: "15 23 * * 4"
-    - cron: "15 0 * * 5"
   workflow_dispatch:
     inputs:
       edition_date:

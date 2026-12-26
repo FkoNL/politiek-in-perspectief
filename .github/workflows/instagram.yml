@@ -118,7 +118,8 @@ jobs:
       id-token: write
     uses: ./.github/workflows/deploy-pages.yml
     with:
-      ref: ${{ needs.kaarten.outputs.commit }}
+      # De actuele site bevat ook eventueel net gepubliceerde regionale katernen.
+      ref: main
 
   instagram:
     needs: [kaarten, website]
