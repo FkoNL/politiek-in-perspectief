@@ -1,0 +1,43 @@
+{
+  "edition": "2026-12-27",
+  "source_sha256": "2cd613727b4098b7876f3a6d8810250f926c002ba1249c89afb960d2b353bc71",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "caption": "Deze editie volgt hoe beleid overgaat naar uitvoering: gemeenten krijgen nieuwe instrumenten voor de warmtetransitie en onderwijsmaatregelen worden concreet. Europees is bijna €10 miljard aan Oekraïne uitbetaald; de oproep tot een langer staakt-het-vuren is geen akkoord. Voor batterijhandel tussen de EU en het VK komt tijdelijk meer administratieve flexibiliteit, terwijl nieuwe oorsprongsregels blijven gelden.\n\nVolledig overzicht en bronnen via de link in bio.",
+  "content": {
+    "intro": "Warmtetransitie, onderwijsmaatregelen, Oekraïnesteun en batterijhandel.",
+    "caption": "Deze editie volgt hoe beleid overgaat naar uitvoering: gemeenten krijgen nieuwe instrumenten voor de warmtetransitie en onderwijsmaatregelen worden concreet. Europees is bijna €10 miljard aan Oekraïne uitbetaald; de oproep tot een langer staakt-het-vuren is geen akkoord. Voor batterijhandel tussen de EU en het VK komt tijdelijk meer administratieve flexibiliteit, terwijl nieuwe oorsprongsregels blijven gelden.\n\nVolledig overzicht en bronnen via de link in bio.",
+    "cards": [
+      {
+        "headline": "Gemeenten krijgen meer instrumenten voor aardgasvrije wijken",
+        "body": "De wet en bijbehorende regels treden op 1 januari 2027 in werking. Gemeenten kunnen in hun omgevingsplan gebieden aanwijzen waar de levering van aardgas op termijn stopt. Dat betekent niet dat woningen direct van het gas gaan.",
+        "status": "Wet in werking vanaf 1 januari 2027",
+        "footer": "Uiterlijk eind 2027 stellen gemeenten een warmteprogramma vast. Betaalbaarheid en haalbaarheid horen bij de lokale afweging."
+      },
+      {
+        "headline": "Onderwijsmaatregelen worden concreet",
+        "body": "Schoolbesturen krijgen per zij-instromende leraar €60.000 in het basis- en voortgezet onderwijs en €40.000 in het mbo. De aanvullende tegemoetkoming voor leenstelselstudenten is vastgesteld op €45,92 per maand waarin recht bestond op een prestatiebeurs.",
+        "status": "Tegemoetkoming vanaf april 2027",
+        "footer": "Volgens DUO krijgt de meerderheid de tegemoetkoming automatisch; bepaalde groepen moeten deze aanvragen."
+      },
+      {
+        "headline": "EU betaalt bijna €10 miljard aan Oekraïne uit",
+        "body": "Op 22 december maakte de Europese Commissie €8,37 miljard voor defensie en €1,45 miljard aan macrofinanciële bijstand over. Europese leiders riepen daarnaast op tot één doorlopend staakt-het-vuren van 24 december tot en met 8 januari.",
+        "status": "Uitbetaling; oproep is geen akkoord",
+        "footer": "€256 miljoen is nog niet uitgekeerd wegens onvoldoende vervulde hervormingsstappen. Naleving van bestanden blijft een open vraag."
+      },
+      {
+        "headline": "EU en VK versoepelen tijdelijk batterijhandel",
+        "body": "Vanaf 1 januari 2027 gelden nieuwe oorsprongsregels voor onder meer actieve kathodematerialen. Een EU-VK-besluit biedt tijdelijk flexibiliteit bij de administratie en oorsprongsverklaringen, maar draait de nieuwe eisen niet algemeen terug.",
+        "status": "Tijdelijke flexibiliteit",
+        "footer": "De bijzondere boekhoudkundige regeling kan tot eind 2029 worden gebruikt. De overgang voor bepaalde oorsprongsverklaringen loopt tot eind อบ"
+      }
+    ]
+  }
+}
