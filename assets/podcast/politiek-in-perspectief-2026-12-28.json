@@ -1,0 +1,151 @@
+{
+  "title": "Politiek in Perspectief — 28 december 2026",
+  "status": "klaar",
+  "publication_date": "2026-12-28",
+  "period": "21 december 2026–27 december 2026",
+  "ai_voice": true,
+  "disclosure": "Deze aflevering is ingesproken met een AI-stem, op basis van menselijke instructies.",
+  "voice": "marin",
+  "model": "gpt-4o-mini-tts",
+  "duration_seconds": 586.05,
+  "raw_duration_seconds": 586.05,
+  "tempo_adjustment": 1,
+  "narration_speed": 1,
+  "narration_instructions": "Spreek rustig, helder en warm Nederlands. Houd het tempo bedachtzaam en journalistiek, zonder opgewekte reclamesfeer.",
+  "word_count": 1141,
+  "source_edition": "edities/2026-12-27.html",
+  "source_blob_sha": "09eb97c3322f6e79497e04306ee709ff870f3448",
+  "generated_at": "2026-12-28T02:58:03.788Z",
+  "chapters": [
+    {
+      "title": "Opening",
+      "start_seconds": 0
+    },
+    {
+      "title": "Arbeidsvoorwaarden en beschut werk",
+      "start_seconds": 39.45
+    },
+    {
+      "title": "Gemeentelijke regie op warmte",
+      "start_seconds": 106.8
+    },
+    {
+      "title": "Waterbeleid ter inzage",
+      "start_seconds": 166.65
+    },
+    {
+      "title": "Veiligheid in het openbaar vervoer",
+      "start_seconds": 225.65
+    },
+    {
+      "title": "Onderwijsmaatregelen worden concreet",
+      "start_seconds": 291.55
+    },
+    {
+      "title": "Europese steun aan Oekraïne",
+      "start_seconds": 356.8
+    },
+    {
+      "title": "Herstelfonds en hervormingsvoorwaarden",
+      "start_seconds": 425.1
+    },
+    {
+      "title": "Batterijhandel met het Verenigd Koninkrijk",
+      "start_seconds": 481.65
+    },
+    {
+      "title": "Vooruitblik en afsluiting",
+      "start_seconds": 538.4
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/22/gelijkwaardige-arbeidsvoorwaarden-voor-uitzendkrachten",
+      "title": "Rijksoverheid — Arbeidsvoorwaarden uitzendkrachten"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/23/werknemer-met-beperking-makkelijker-naar-werk-door-vaste-loonkostensubsidie",
+      "title": "Rijksoverheid — Vaste loonkostensubsidie beschut werk"
+    },
+    {
+      "url": "https://www.volkshuisvestingnederland.nl/actueel/nieuws/2026/12/21/wet-gemeentelijke-instrumenten-warmtetransitie-vanaf-1-januari-2027-van-kracht",
+      "title": "Volkshuisvesting Nederland — Inwerkingtreding warmtetransitie"
+    },
+    {
+      "url": "https://www.volkshuisvestingnederland.nl/onderwerpen/verduurzamen-en-verbeteren/lokale-warmtetransitie/wet-gemeentelijke-instrumenten-warmtetransitie",
+      "title": "Volkshuisvesting Nederland — Gemeentelijke instrumenten"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/21/nederlandse-strijd-met-het-water-verandert-grote-opgaven-vragen-om-meer-regie",
+      "title": "Rijksoverheid — Nieuwe koers waterbeleid"
+    },
+    {
+      "url": "https://www.officielebekendmakingen.nl/stcrt-2026-45856.pdf",
+      "title": "Staatscourant — Officiële kennisgeving inspraak"
+    },
+    {
+      "url": "https://unievanwaterschappen.nl/nationaal-waterprogramma-adresseert-grote-opgaven-uitvoering-vraagt-om-duidelijke-keuzes/",
+      "title": "Unie van Waterschappen — Uitvoering vraagt keuzes"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/21/samen-werken-aan-het-verbeteren-van-de-sociale-veiligheid-in-het-ov",
+      "title": "Rijksoverheid — Convenant sociale veiligheid ov"
+    },
+    {
+      "url": "https://open.overheid.nl/documenten/ad9c1a73-6072-40c4-adb7-bae4d7a1e7af",
+      "title": "IenW — Kamerbrief vervoer- en beheerplannen"
+    },
+    {
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/21/veranderingen-in-regelgeving-ocw-per-1-januari-2027",
+      "title": "Rijksoverheid — OCW-veranderingen 2027"
+    },
+    {
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-36294.html",
+      "title": "Staatscourant — Regeling subsidie zij-instroom"
+    },
+    {
+      "url": "https://www.duo.nl/particulier/home/actueel/leenstelselstudenten-krijgen-aanvullende-tegemoetkoming.jsp",
+      "title": "DUO — Uitvoering aanvullende tegemoetkoming"
+    },
+    {
+      "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en?prefLang=hr",
+      "title": "Europese Commissie — Uitbetaling Oekraïnelening"
+    },
+    {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
+      "title": "Europese Raad — Verklaring over bestandperiodes"
+    },
+    {
+      "url": "https://cyprus.representation.ec.europa.eu/news/commission-disburses-more-eur29-billion-belgium-cyprus-ireland-lithuania-malta-portugal-spain-and-2026-12-22_en?prefLang=ro",
+      "title": "Europese Commissie — Laatste herstelbetalingen"
+    },
+    {
+      "url": "https://taxation-customs.ec.europa.eu/news/eu-uk-trade-and-cooperation-agreement-tca-2026-12-22_en",
+      "title": "Europese Commissie — Nieuwe afspraken EU-VK"
+    },
+    {
+      "url": "https://commission.europa.eu/document/download/ee1eaa3e-f555-4226-ba93-a934bbae30b1_en?filename=Decision-2-2026-application-accounting-segregation-batteries-electrified-vehicles-battery-cells-origin-documents_en.pdf",
+      "title": "Partnerschapsraad EU-VK — Besluit 2/2026"
+    },
+    {
+      "url": "https://taxation-customs.ec.europa.eu/document/download/a98f2184-0e63-4163-bd0f-51399b790153_en?filename=Guidance-on-validity-of-statements-on-origin-and-application-of-accounting-segregation-for-EVs-and-batteries.pdf",
+      "title": "Europese Commissie — Uitvoeringsrichtsnoeren batterijen"
+    },
+    {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/",
+      "title": "Europese Raad — Reactie op MATCH Act"
+    },
+    {
+      "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)799357",
+      "title": "EPRS — Plenaire terugblik december"
+    },
+    {
+      "url": "https://research.europarl.europa.eu/home/topics/budgetary-affairs/BUDGET/steps-to-agreement-2028-34-mff.html",
+      "title": "EPRS — Stappen naar de meerjarenbegroting"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12016E312",
+      "title": "EUR-Lex — Artikel 312 EU-werkingsverdrag"
+    }
+  ]
+}
